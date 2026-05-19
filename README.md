@@ -35,7 +35,7 @@ pizza-palace-website/
 
 ## 🔗 GitHub Repository
 
-https://github.com/bhaktifron12/pizza-palace-website
+https://github.com/bhaktifron12/Synent-Task-7-Multi-Page-Website-Bhakti.git
 
 ---
 
