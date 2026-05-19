@@ -1,4 +1,4 @@
-# Synent-Task-7-Multi-Page-Website-Bhakt
+# Synent-Task-7-Multi-Page-Website-Bhakti
 A modern and responsive multi-page website created as part of Task 7 for the Synent Technologies Web Development Internship Program
 
 ---
